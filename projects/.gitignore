@@ -1,0 +1,13 @@
+# Generated picture and sound under clip and cut folders.
+# Media over about 50 MB stays out of Git; see projects/README.md.
+# .gitkeep remains tracked so the empty folders stay in the tree.
+
+**/08-assets/clips/**/*.mp4
+**/08-assets/clips/**/*.mov
+**/08-assets/clips/**/*.wav
+**/09-cut/**/*.mp4
+**/09-cut/**/*.mov
+**/09-cut/**/*.wav
+
+!**/08-assets/clips/**/.gitkeep
+!**/09-cut/**/.gitkeep
